@@ -18,6 +18,7 @@ import {
   type ProductItem,
   type SiteSettings,
 } from '../services/CmsClient';
+import { PrathamLogo } from '../components/PrathamLogo';
 
 interface HomePageProps {
   readonly onOpenAdmin: () => void;
@@ -66,9 +67,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAdmin }) => {
       <header className="sticky top-0 z-30 border-b border-orange-100 bg-white/95 backdrop-blur-sm">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-orange-600 text-lg font-black text-white shadow-sm">
-              P
-            </div>
+            <PrathamLogo size={40} />
             <div>
               <p className="text-base font-extrabold tracking-tight text-slate-900">
                 {settings.brand_name}
