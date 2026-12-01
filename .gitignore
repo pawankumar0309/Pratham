@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-dev/
+dist-test/
+.vite/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+docs/private/

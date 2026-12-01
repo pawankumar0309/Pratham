@@ -1,0 +1,9 @@
+name = "pratham-hub-backend"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "../pratham-hub-react/dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pratham-cms-db"
+database_id = "REPLACE_WITH_CLOUDFLARE_D1_ID"
+migrations_dir = "migrations"
