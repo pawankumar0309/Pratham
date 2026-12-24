@@ -299,6 +299,9 @@ export const HomePage: React.FC<HomePageProps> = ({ onOpenAdmin }) => {
 
       <footer className="border-t border-orange-100 bg-white px-4 py-5 text-center text-xs text-slate-500">
         <p>{settings.footer_note}</p>
+        <p className="mt-1 font-medium text-slate-600">
+          © {new Date().getFullYear()} SR Digital Solution • MSME (Udyam): UDYAM-MP-10-0195090 • Made in India
+        </p>
         <button
           type="button"
           onClick={onOpenAdmin}
